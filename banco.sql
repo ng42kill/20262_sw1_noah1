@@ -33,7 +33,7 @@ CREATE TABLE IF NOT EXISTS `tb_contatos` (
   `nm_contato` varchar(200) NOT NULL,
   `ds_email` varchar(200) NOT NULL,
   PRIMARY KEY (`cd_contato`)
-) ENGINE=InnoDB  DEFAULT CHARSET=latin1 AUTO_INCREMENT=10 ;
+) ENGINE=InnoDB  DEFAULT CHARSET=latin1 AUTO_INCREMENT=5 ;
 
 --
 -- Extraindo dados da tabela `tb_contatos`

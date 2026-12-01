@@ -31,6 +31,26 @@
                     console.log("algo aconteceu");
                 });
             });
+            $(document).on("click", ".excluir", function(){
+                var id = $(this).attr("id");
+                alert("ID para excluir: " + id)
+
+                $.ajax({
+                    url: "exclui.php",
+                    type: "POST",
+                    data: "id=" + id,
+                    dataType: "html"
+                    
+                }).done(function(resposta) {
+                    $("div").html(resposta);
+
+                }).fail(function(jqXHR, textStatus ) {
+                    alert("Request failed: " + textStatus);
+
+                }).always(function() {
+                    console.log("algo aconteceu");
+                });
+            })
         });
     </script>
 </head>

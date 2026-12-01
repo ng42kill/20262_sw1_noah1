@@ -33,7 +33,6 @@
             });
             $(document).on("click", ".excluir", function(){
                 var id = $(this).attr("id");
-                alert("ID para excluir: " + id)
 
                 $.ajax({
                     url: "exclui.php",

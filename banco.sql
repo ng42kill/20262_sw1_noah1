@@ -42,8 +42,8 @@ CREATE TABLE IF NOT EXISTS `tb_contatos` (
 INSERT INTO `tb_contatos` (`cd_contato`, `nm_contato`, `ds_email`) VALUES
 (1, 'noah godoy', 'noah@godoy.com'),
 (2, 'tony testes', 'test@gmail.com'),
-(5, 'terry tentativas', 'try@gmail.com'),
-(9, 'sharkpuppetbr23232', 'gau');
+(3, 'terry tentativas', 'try@gmail.com'),
+(4, 'sharkpuppetbr23232', 'gau');
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;

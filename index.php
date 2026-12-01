@@ -11,7 +11,7 @@
     <script src="jquery-4.0.0.min.js"></script>
     <script> 
         $(document).ready(function(){
-            $("button").click(function(){
+            $("#enviar").click(function(){
                 var nome = $("#nome").val();
                 var email = $("#email").val();
 
@@ -35,10 +35,10 @@
     </script>
 </head>
 <body>
-        <button type="button" class="btn btn-primary">Novo</button><br>
+        <button type="button" class="btn btn-secondary">Novo</button><br>
         <input type="text" id="nome"> nome <br>
         <input type="text" id="email"> email <br>
-        <button>Enviar</button><br>
+        <button id="enviar">Enviar</button><br>
         <br>
         <div><?php exibe(); ?></div>
 </body>

@@ -16,7 +16,7 @@ foreach($resultados as $user){
                 <p class="card-text">
                     <?php echo $user->ds_email; ?>
                 </p>
-                <button type="button" class="btn btn-primary">Editar</button> <button type="button" class="btn btn-primary">Excluir</button>
+                <button class="btn btn-danger excluir" id= <?php echo $user->cd_contato; ?>>Excluir</button>
             </div>
         </div>
 <?php
